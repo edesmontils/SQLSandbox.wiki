@@ -10,7 +10,7 @@
 * [https://www.w3schools.com/sql/default.asp](https://www.w3schools.com/sql/default.asp)
 
 * |            Critères             |     Lien 1    |     Lien 2    |     Lien 3    |     Lien 4    |     Lien 5    |     Lien 6    |
-* | ------------------------------- |:-------------:|: -----------: |: -----------: |: -----------: |: -----------: |: -----------: |
+* | ------------------------------- | ------------- |  -----------  |  -----------  |  -----------  |  -----------  |  -----------  |
 * | Choix du type de la question    |       0       |       1       |       0       |       0       |       1       |       1       |
 * | Installation/Utilisation facile |       1       |       1       |       1       |       1       |       1       |       1       |
 * | Ajout de BD possible et facile  |       1       |       0       |       1       |       1       |       0       |       0       |

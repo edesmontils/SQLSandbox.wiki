@@ -3,23 +3,22 @@
 * Lien 3 : [sqlfidlle](http://sqlfiddle.com/)
 * Lien 4 : [extendsclass](https://extendsclass.com/mysql-online.html#)
 * Lien 5 : [isn-icn-ljm.pagesperso-orange](https://isn-icn-ljm.pagesperso-orange.fr/SQL/)
+* Lien 6 : [webtic.free](http://webtic.free.fr/sql/exint/q1.htm)
+
 * [http://webtic.free.fr/sql/exint/q1.htm](http://webtic.free.fr/sql/exint/q1.htm)
 * [https://isn-icn-ljm.pagesperso-orange.fr/SQL/](https://isn-icn-ljm.pagesperso-orange.fr/SQL/)
 * [https://www.w3schools.com/sql/default.asp](https://www.w3schools.com/sql/default.asp)
 
-*** Code Markdown ***
-*********************
-
-|            Critères             |     Lien 1    |   header 3 |
-| ------------------------------- |: -----------: | ---------: |
-| Choix du type de la question    |       1       |      value |
-| Installation/Utilisation facile |       2       |      value |
-| Ajout de BD possible et facile  |       3       |      value |
-| Question à trou                 |       1       |      value |
-| Fonctions avancées              |       2       |      value |
-| Requêtes SQL basiques           |       3       |      value |
-| Cours                           |       1       |      value |
-| Requete SQL libre               |       2       |      value |
-| Exercices                       |       3       |      value |
-| Reponses aux exercices SQL      |       2       |      value |
-| Possibilité de manipuler la BD  |        3        |      value |
+* |            Critères             |     Lien 1    |     Lien 2    |     Lien 3    |     Lien 4    |     Lien 5    |     Lien 6    |
+* | ------------------------------- |: -----------: |: -----------: |: -----------: |: -----------: |: -----------: |: -----------: |
+* | Choix du type de la question    |       0       |       1       |       0       |       0       |       1       |       1       |
+* | Installation/Utilisation facile |       1       |       1       |       1       |       1       |       1       |       1       |
+* | Ajout de BD possible et facile  |       1       |       0       |       1       |       1       |       0       |       0       |
+* | Question à trou                 |       0       |       1       |       0       |       0       |       0       |       0       |
+* | Fonctions avancées              |       1       |       0       |       0       |       1       |       0       |       0       |
+* | Requêtes SQL basiques           |       1       |       1       |       0       |       1       |       1       |       0       |
+* | Cours                           |       1       |       1       |       0       |       0       |       1       |       1       |
+* | Requete SQL libre               |       0       |       0       |       1       |       1       |       1       |       0       |
+* | Exercices                       |       0       |       1       |       0       |       0       |       1       |       1       |
+* | Reponses aux exercices SQL      |       0       |       1       |       0       |       0       |       0       |       1       |
+* | Possibilité de manipuler la BD  |       1       |       0       |       0       |       1       |       0       |       0       |

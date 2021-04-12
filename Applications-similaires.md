@@ -10,7 +10,7 @@
 * [https://www.w3schools.com/sql/default.asp](https://www.w3schools.com/sql/default.asp)
 
 * |            Critères             |     Lien 1    |     Lien 2    |     Lien 3    |     Lien 4    |     Lien 5    |     Lien 6    |
-* | ------------------------------- |: -----------: |: -----------: |: -----------: |: -----------: |: -----------: |: -----------: |
+* | ------------------------------- |:-------------:|: -----------: |: -----------: |: -----------: |: -----------: |: -----------: |
 * | Choix du type de la question    |       0       |       1       |       0       |       0       |       1       |       1       |
 * | Installation/Utilisation facile |       1       |       1       |       1       |       1       |       1       |       1       |
 * | Ajout de BD possible et facile  |       1       |       0       |       1       |       1       |       0       |       0       |
@@ -18,7 +18,7 @@
 * | Fonctions avancées              |       1       |       0       |       0       |       1       |       0       |       0       |
 * | Requêtes SQL basiques           |       1       |       1       |       0       |       1       |       1       |       0       |
 * | Cours                           |       1       |       1       |       0       |       0       |       1       |       1       |
-* | Requete SQL libre               |       0       |       0       |       1       |       1       |       1       |       0       |
+* | Requête SQL libre               |       0       |       0       |       1       |       1       |       1       |       0       |
 * | Exercices                       |       0       |       1       |       0       |       0       |       1       |       1       |
-* | Reponses aux exercices SQL      |       0       |       1       |       0       |       0       |       0       |       1       |
+* | Réponses aux exercices SQL      |       0       |       1       |       0       |       0       |       0       |       1       |
 * | Possibilité de manipuler la BD  |       1       |       0       |       0       |       1       |       0       |       0       |

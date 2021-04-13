@@ -53,4 +53,5 @@ Une fois dans le TP, il sera aussi possible à tout moment de cliquer sur un bou
   - La purge consiste à réinitialiser la base de données après la fermeture de la session ouverte. Par moments, la purge ne se fait par correctement et donc certaines bases de données sont modifiées à la réouverture de la session alors qu’elle ne le devrait pas
 Il sera donc important de régler ce problème si l’application web est destinée à être utilisée par plusieurs personnes à la fois (par exemple une classe).
 
-# Planning Prévisionnel : https://docs.google.com/spreadsheets/d/190SI8EAPuJLcGs5S19QKLjw4thqZW69Wxp3TQKhx1sM/edit?usp=sharing
+# Planning Prévisionnel : 
+- Voici notre planning prévisionnel : [Planning Prévisionnel](https://docs.google.com/spreadsheets/d/190SI8EAPuJLcGs5S19QKLjw4thqZW69Wxp3TQKhx1sM/edit?usp=sharing)

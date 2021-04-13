@@ -50,3 +50,6 @@ Une fois dans le TP, il sera aussi possible à tout moment de cliquer sur un bou
 - Ajout d’un guide d’utilisation de l’application
   - Une fois l’extension de l’application effectuée, il sera nécessaire de créer un document expliquant toutes les fonctionnalités de l’application.
 - Purge à régler
+  - La purge consiste à réinitialiser la base de données après la fermeture de la session ouverte. Par moments, la purge ne se fait par correctement et donc certaines bases de données sont modifiées à la réouverture de la session alors qu’elle ne le devrait pas
+Il sera donc important de régler ce problème si l’application web est destinée à être utilisée par plusieurs personnes à la fois (par exemple une classe).
+

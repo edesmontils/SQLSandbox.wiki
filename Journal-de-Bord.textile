@@ -7,3 +7,13 @@
 *  13/04/21
      - Ajout des parties Contexte et Critères dans le cahier des charges
      - Définition d'un planning prévisionnel
+
+*  14/04/21
+     - Compréhension des changements dans le code source (déplacement des fichiers xml des bases de données)
+     - Revue du cahier des charges
+     - Réunion visioconférence 
+
+*  15/04/21
+     - Revue des différentes parties du cahier des charges
+     - Regroupement et redéfinition des différents critères du tableau de comparaison 
+     - Ajout dans le tableau des critères et dans le cahier des charges, les atouts de SQLSandbox

@@ -43,11 +43,13 @@ La purge de l’application ayant un problème, une correction devra donc être 
 
 **Fonctionnalités :** 
 
-- Ajout de fonctions de recherche SQL via un ajout de TP
-  - Résultats attendus
-  - Requêtes à trou
+- Ajout de TP
   - Il sera possible en cliquant sur une des bases de données depuis l’onglet “Description des bases”, de pouvoir cliquer sur un TP disponible en lien avec la BD sélectionnée. Un onglet “TP” dans lequel il y aura le/les TP, peut être envisagé.
 Les TP regrouperont différentes questions comme des requêtes simples à effectuer, des requêtes avec un résultat précis attendu, ou encore des requêtes à trous.
+
+- Ajout de fonctionnalités pour les exercices
+  - Résultats attendus, il sera possible pour le professeur de déposer dans son TP les résultats attendus pour chaque question. Quand un élève validera sa réponse, elle sera comparée avec le résultat attendu et un message de retour sera envoyé.
+  - Requêtes à trou, il sera possible pour le professeur d'ajouter des questions avec des requêtes à trou dans son TP.
 
 - Possibilité de générer un fichier résultat
   - Il sera possible pour l’élève de générer un fichier résultats. Cela peut être nécessaire dans le cas où un élève devra rendre son travail effectué lors du TP. Ce fichier comportera toutes les requêtes SQL “validées” par le logiciel.

@@ -1,3 +1,3 @@
-- Le diagramme de cas d'utilisation ainsi que les diagramme des flux sont disponibles dans ce [google doc](https://docs.google.com/document/d/11vswn13cQ4cPDPUaXs5Rb9D4nZPtLs6Wibwfc-VwUOs/edit?usp=sharing). Les actions que peuvent réaliser les différents acteurs (Enseignant et élèves) y sont représentées. 
+- Le diagramme de cas d'utilisation ainsi que les diagrammes des flux sont disponibles dans ce [google doc](https://docs.google.com/document/d/11vswn13cQ4cPDPUaXs5Rb9D4nZPtLs6Wibwfc-VwUOs/edit?usp=sharing). Les actions que peuvent réaliser les différents acteurs (Enseignant et élèves) y sont représentées. 
 
 - Les différentes maquettes des fonctionnalités sont disponibles dans ce [document](https://docs.google.com/document/d/1mqV7bIiHLlMtKNXcMSF-ZjGTMxFAEnB1TGbcgFWZK1s/edit?usp=sharing). Il y a notamment les maquettes d'un exercice type, et d'un TP noté.

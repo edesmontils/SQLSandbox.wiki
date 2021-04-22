@@ -31,3 +31,8 @@
      - Modification des diagrammes de flux
      - Réunion visioconférence
      - Bilan des modifications à faire sur les différents diagrammes  
+
+*  22/04/21
+     - Modification des diagrammes de flux
+     - Mise à jour du cahier des charges
+     - Modification des différents templates

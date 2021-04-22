@@ -17,3 +17,17 @@
      - Revue des différentes parties du cahier des charges
      - Regroupement et redéfinition des différents critères du tableau de comparaison 
      - Ajout dans le tableau des critères et dans le cahier des charges, les atouts de SQLSandbox
+
+*  19/04/21
+     - Réunion visioconférence
+     - Création des premiers diagrammes de cas d'utilisation 
+     - Restructuration du cahier des charges
+
+*  20/04/21
+     - Création de nouveaux diagrammes de cas d'utilisation 
+     - Création des diagrammes de flux
+
+*  21/04/21
+     - Modification des diagrammes de flux
+     - Réunion visioconférence
+     - Bilan des modifications à faire sur les différents diagrammes  

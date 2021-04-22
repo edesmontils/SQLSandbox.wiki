@@ -26,7 +26,8 @@ En conclusion, au vu des différents sites concurrents visités, chaque site pro
 
 # Objectif :
 
-Dans une extension future, il sera possible d’ajouter un/des travaux pratiques pour chaque base de données présente sur l’application web. Dans l’onglet de la base de données, il y aura une nouvelle catégorie “Travaux pratiques”, du même style que le sommaire, avec la liste des différents TP.
+Dans une extension future, il sera possible d’ajouter un/des travaux pratiques pour chaque base de données présente sur l’application web. 
+Dans l’onglet de la base de données, il y aura une nouvelle catégorie “Travaux pratiques”, du même style que le sommaire, avec la liste des différents TP.
 
 Dans le travail pratique, il sera possible d’effectuer plusieurs exercices : 
   - Une requête simple. Il pourra être demandé quelle requête il faut effectuer pour obtenir un certain résultat. 

@@ -26,15 +26,34 @@ En conclusion, au vu des différents sites concurrents visités, chaque site pro
 
 # Objectif :
 
-Dans une extension future, il sera possible d’ajouter un/des travaux pratiques pour chaque base de données présente sur l’application web. 
-Dans l’onglet de la base de données, il y aura une nouvelle catégorie “Travaux pratiques”, du même style que le sommaire, avec la liste des différents TP.
+Dans une extension future, Un enseignant pourra ajouter une base de données. Pour cela, il fournira plusieurs fichiers : 
+  - Un fichier de configuration au format xml de la forme "config.xml"
+  - Le fichier sqlite de la base de données de la forme "nom.sql"
+
+L'enseignant pourra aussi ajouter un/des travaux pratiques pour chaque base de données présente sur l’application web. Un travail pratique sera composé de questions sur un ou plusieurs thèmes.
+
+Pour créer un TP, il commencera par choisir si c'est un TP noté ou non. Ensuite il choisira s'il souhaite que son TP soit accessible de tous, ou uniquement par mot de passe. Une fois cela fait, il peut choisir de récupérer des questions déjà existantes pour les insérer dans son TP, mais il peut aussi créer ses propres questions. Dans ce cas-là, il doit choisir un thème (projection, selection, ...), un type (question à trous, expression d'une intention, ...), Définir sa question ainsi que sa réponse. Il pourra aussi choisir s'il souhaite ajouter ou non des aides pour permettre à l'utilisateur de mieux comprendre.
+
+Il y aura une nouvelle catégorie “Travaux pratiques”, du même style que le sommaire, avec la liste des différents TP non noté qui seront considérés comme des exercices, et une autre liste qui contient les différents TP notés.
 
 Dans le travail pratique, il sera possible d’effectuer plusieurs exercices : 
-  - Une requête simple. Il pourra être demandé quelle requête il faut effectuer pour obtenir un certain résultat. 
-  - Une requête complexe. Dans le même principe qu’une requête simple, il sera demandé d’effectuer une requête pour obtenir un résultat, mais la requête pourra contenir des spécificités comme ORDER BY, COUNT, ...
+
+  - Une recherche avec intention. C'est-à-dire qu'une intention sera fournie et l'utilisateur doit l'interpréter pour exprimer la requête qui permet de répondre à l'intention.
+  - Une recherche avec résultat. Une demande telle que "afficher les x éléments de y" sera proposée et l'utilisateur devra exprimer la requête qui permet de répondre à la question. 
+  - Une recherche de l'intention. Une requête sera fournie et l'utilisateur doit interpréter cette requête pour expliquer ce qu'elle retourne.
   - Une requête à trous. Par exemple, une requête sera proposée avec une zone de texte à la place du SELECT pour laisser l’utilisateur compléter et ainsi obtenir le résultat attendu.
 
-À la fin d’un TP, il sera possible d’enregistrer ses résultats dans un fichier pour ainsi garder une trace du travail effectué. Cela peut être utile dans le cas d’un TP noté où l’élève devra rendre son travail.
+Dans un TP sous forme d'exercice, l'élève pourra répondre aux questions et aura une correction pour chaque question. La validation ou non d'une répone se fait de façon différente en fonction du type de la question : 
+  - Pour une recherche avec intention, une comparaison est effectuée entre la base de données obtenue avec la requête de l'élève et avec la requête réponse. Si les deux bases de données contiennent les mêmes éléments, la réponse sera validée. 
+  - Pour une recherche avec résultat, comme précédemment, il y a une comparaison des deux bases de données obtenues.
+  - Pour une recherche de l'intention, il n'y aura pas de vérification, l'utilisateur pourra néanmoins comparer son intention avec l'intention qui était attendue et donc, de se faire un avis personnel de la validation de sa réponse.
+  - Une requête à trous, la vérification se fait comme pour les deux premiers types, c'est-à-dire en comparant les bases de données obtenues, ou bien en comparant les valeurs placées dans les différents trous avec les valeurs attendues.
+
+Sur chaque question, l'utilisateur pourra avoir accès à une aide, si elle est disponible. L'aide pourra être sous la forme d'un cours, d'une explication, ou d'un indice sur la réponse.
+
+Les TP notés sont de la même forme que les exercices. Sauf qu'ils auront un temps défini de réalisation. L'utilisateur ne pourra plus avoir accès au TP, ou répondre aux questions une fois le temps écoulé après l'ouverture du TP. Lors d'un TP noté, contrairement aux TP classiques, l'utilisateur n'aura ni accès aux aides, ni avoir le résultat d'une question.
+
+À la fin, il sera possible d’enregistrer ses résultats dans un fichier pour ainsi pouvoir permettre d'envoyer ses réponses à l'enseignant.
 
 L’application web pourra aussi permettre de créer des bases de données. Ainsi il sera aussi possible de travailler sur ses propres bases de données. La création et l’implémentation d’une base de données pourront donc aussi être demandée lors d’un travail pratique.
 

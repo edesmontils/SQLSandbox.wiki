@@ -41,3 +41,8 @@
      - Finition des modifications des diagrammes de flux
      - Mise à jour du cahier des charges
      - Finition des modifications des différents templates
+
+*  26/04/21
+     - Réunion visioconférence
+     - Nouvelle modifications des diagrammes de flux
+     - Nouvelle modifications des différents templates

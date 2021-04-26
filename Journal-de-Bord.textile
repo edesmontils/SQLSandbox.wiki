@@ -36,3 +36,8 @@
      - Modification des diagrammes de flux
      - Mise à jour du cahier des charges
      - Modification des différents templates
+
+*  23/04/21
+     - Finition des modifications des diagrammes de flux
+     - Mise à jour du cahier des charges
+     - Finition des modifications des différents templates

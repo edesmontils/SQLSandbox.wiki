@@ -46,3 +46,32 @@
      - Réunion visioconférence
      - Nouvelle modifications des diagrammes de flux
      - Nouvelle modifications des différents templates
+
+*  27/04/21
+     - Finition des modifications des diagrammes de flux
+     - Finition des modifications des différents templates
+
+*  28/04/21
+     - Résolution d'un problème d'installation de l'application sur nos pc
+     - Début des premiers test de code
+
+*  29/04/21
+     - Dorian : Début du développement de la vérification des résultats de l'utilisateur
+     - Samuel : Début du développement de l'affichage des tp
+
+*  30/04/21
+     - Dorian : Début du développement de l'affichage des questions
+     - Samuel : Suite du développement de l'affichage des tp
+
+*  03/05/21
+     - Réunion visioconférence
+     - Dorian : Suite du développement de l'affichage des questions
+     - Samuel : Suite du développement de l'affichage des tp
+
+*  04/05/21
+     - Dorian : Suite du développement de l'affichage des questions
+     - Samuel : Suite du développement de l'affichage des tp
+
+*  05/05/21
+     - Dorian : 
+     - Samuel : 

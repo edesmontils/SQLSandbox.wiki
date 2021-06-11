@@ -102,3 +102,14 @@ Il sera donc important de régler ce problème si l’application web est destin
 # Planning Prévisionnel : 
 
 - Voici notre planning prévisionnel : [Planning Prévisionnel](https://docs.google.com/spreadsheets/d/190SI8EAPuJLcGs5S19QKLjw4thqZW69Wxp3TQKhx1sM/edit?usp=sharing)
+
+# Extension (par ordre de priorité)
+
+- Mettre en place la comparaison d'une requête d'un TP avec le résultat de la question. Actuellement seulement le résultat de la requête effectuée est affiché.
+- Avoir la possibilité de valider une question.
+- Pouvoir retourner à la liste des questions, après avoir cliqué sur une question. En effet, il n'est actuellement pas possible de retourner à la liste des questions. Le bouton retour est mis en place mais n'est pas fonctionnel.
+- Enregistrer une question dans l'historique. Le bouton est mis en place mais les données ne sont pas correctement envoyées.
+- Extension du timer d'un TP noté. Actuellement le timer n'est qu'indicatif et est définit à 60 minutes. Il faudrait exploiter la date de début et la date de fin d'un TP pour pouvoir mettre en place plusieurs fonctionnalités, comme l'ouverture et la fermeture automatique d'un TP et aussi éviter le reset du Timer lorsqu'on relance un TP après l'avoir quitté.
+- Valider un TP. Il n'est pas encore possible de valider un TP lorsque l'utilisateur a validé ses réponses.
+- Enregistrer un TP. Après l'avoir validé, avoir la possibilité à l'utilisateur de générer un fichier contenant les résultats des questions de son TP.
+- Avoir la possibilité de réaliser des questions plus complexes que des requêtes simples. Comme pouvoir effectuer des questions à trou et des recherches d'intention.
